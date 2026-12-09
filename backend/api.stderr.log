@@ -1,0 +1,6 @@
+INFO:     Started server process [33136]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8210 (Press CTRL+C to quit)
+C:\Users\LENOVO\AppData\Local\Programs\Python\Python314\Lib\site-packages\PIL\TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))

@@ -1,0 +1,17 @@
+INFO:     127.0.0.1:37737 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17207 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8907 - "GET /classes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56245 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54017 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38853 - "GET /classes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61440 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61440 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61441 - "GET /history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17747 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1298 - "GET /classes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9249 - "GET /classes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52517 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22000 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53103 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20099 - "GET /health HTTP/1.1" 200 OK

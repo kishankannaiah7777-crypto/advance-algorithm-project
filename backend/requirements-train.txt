@@ -1,0 +1,6 @@
+-r requirements-model.txt
+datasets>=3,<6
+huggingface-hub>=0.30,<2
+imagehash>=4,<5
+scikit-learn>=1.6,<2
+scipy>=1.15,<2
